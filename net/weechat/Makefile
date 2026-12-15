@@ -63,7 +63,6 @@ define Package/weechat-minimal
   VARIANT:=minimal
   DEFAULT_VARIANT:=1
   PROVIDES:=weechat
-  CONFLICTS:=weechat-full
 endef
 
 define Package/weechat-minimal/description
@@ -77,6 +76,7 @@ define Package/weechat-full
   DEPENDS+= +libncurses
   VARIANT:=full
   PROVIDES:=weechat
+  CONFLICTS:=weechat-full
 endef
 
 define Package/weechat-full/description
