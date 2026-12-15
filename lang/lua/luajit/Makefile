@@ -27,6 +27,7 @@ define Package/luajit
   TITLE:=LuaJIT
   URL:=https://www.luajit.org
   DEPENDS:=@HAS_LUAJIT_ARCH @!riscv64
+  CONFLICTS:=luajit2
 endef
 
 define Package/luajit/description
