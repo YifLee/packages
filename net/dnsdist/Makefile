@@ -38,7 +38,6 @@ define Package/dnsdist/Default
 	  @HAS_LUAJIT_ARCH +luajit
   URL:=https://dnsdist.org/
   VARIANT:=$(1)
-  PROVIDES:=dnsdist
 endef
 
 define Package/dnsdist/description/Default
