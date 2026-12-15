@@ -89,6 +89,7 @@ Package/dnsdist/install=$(call Package/dnsdist/install/Default,$1)
 
 define Package/dnsdist-full
   $(call Package/dnsdist/Default,full,- full version with all the features built in)
+  PROVIDES:=dnsdist
   DEPENDS+= \
 	  +libedit \
 	  +libfstrm \
